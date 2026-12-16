@@ -16,6 +16,7 @@ SITES = [
     {"nom": "Silikin Village Événements", "url": "https://www.silikinvillage.com/evenements/"},
     {"nom": "Institut Français RDC Événements", "url": "https://www.ifrdc.org/evenements"},
     {"nom": "CCK Événements", "url": "https://cck-cd.com/evenements/"},
+    {"nom": "Académie des Beaux-Arts Kinshasa Blog", "url": "https://academie-kinshasa.cd/index.php/blog-full-right-sidebar-with-frame/"},
 
     # Ajoute d'autres sites ici en suivant le même modèle :
     # {"nom": "Autre Organisation", "url": "https://exemple.org/evenements"},
