@@ -11,6 +11,8 @@ from bs4 import BeautifulSoup
 # Remplace les URLs ci-dessous par les vraies pages Agenda / Actualités
 SITES = [
     {"nom": "Centre Wallonie-Bruxelles (Exemple)", "url": "https://www.wbi.be/"},
+        {"nom": "Eventbrite Kinshasa", "url": "https://www.eventbrite.fr/d/democratic-republic-of-the-congo/kinshasa/"},
+
     # Ajoute d'autres sites ici en suivant le même modèle :
     # {"nom": "Autre Organisation", "url": "https://exemple.org/evenements"},
 ]
