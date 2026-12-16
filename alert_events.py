@@ -18,6 +18,8 @@ SITES = [
     {"nom": "CCK Événements", "url": "https://cck-cd.com/evenements/"},
     {"nom": "Académie des Beaux-Arts Kinshasa Blog", "url": "https://academie-kinshasa.cd/index.php/blog-full-right-sidebar-with-frame/"},
     {"nom": "CCIFE RD Congo Actualités", "url": "https://www.ccife-rdcongo.org/actualites.html"},
+    {"nom": "Numerico Agenda", "url": "https://numerico.cd/fr/agenda"},
+    {"nom": "Numerico Événements à venir", "url": "https://numerico.cd/fr/categorie/evenements-a-venir"},
 
     # Ajoute d'autres sites ici en suivant le même modèle :
     # {"nom": "Autre Organisation", "url": "https://exemple.org/evenements"},
