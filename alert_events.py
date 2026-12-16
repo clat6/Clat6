@@ -12,6 +12,7 @@ from bs4 import BeautifulSoup
 SITES = [
     {"nom": "Centre Wallonie-Bruxelles (Exemple)", "url": "https://www.wbi.be/"},
         {"nom": "Eventbrite Kinshasa", "url": "https://www.eventbrite.fr/d/democratic-republic-of-the-congo/kinshasa/"},
+    {"nom": "Centre Culturel de Kinshasa", "url": "https://centreculturel.cd/agenda"},
 
     # Ajoute d'autres sites ici en suivant le même modèle :
     # {"nom": "Autre Organisation", "url": "https://exemple.org/evenements"},
