@@ -20,6 +20,7 @@ SITES = [
     {"nom": "CCIFE RD Congo Actualités", "url": "https://www.ccife-rdcongo.org/actualites.html"},
     {"nom": "Numerico Agenda", "url": "https://numerico.cd/fr/agenda"},
     {"nom": "Numerico Événements à venir", "url": "https://numerico.cd/fr/categorie/evenements-a-venir"},
+    {"nom": "Youth CD", "url": "https://www.youth.cd/"},
 
     # Ajoute d'autres sites ici en suivant le même modèle :
     # {"nom": "Autre Organisation", "url": "https://exemple.org/evenements"},
