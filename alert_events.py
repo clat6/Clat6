@@ -21,7 +21,18 @@ SITES = [
     {"nom": "Numerico Agenda", "url": "https://numerico.cd/fr/agenda"},
     {"nom": "Numerico Événements à venir", "url": "https://numerico.cd/fr/categorie/evenements-a-venir"},
     {"nom": "Youth CD", "url": "https://www.youth.cd/"},
-
+    {"nom": "RDC Financial Forum", "url": "https://rdcfinancialforum.cd/"},
+    {"nom": "Fintech243 Palabres Fintech", "url": "https://fintech243.com/fr/palabres-fintech/"},
+    {"nom": "Ingenious City Actualités", "url": "https://www.ingeniouscity.com/actualites/"},
+    {"nom": "ACP Économie", "url": "https://acp.cd/economie/"},
+    {"nom": "ADN Actualités", "url": "https://adn.cd/fr/actualites/"},
+    {"nom": "Somba Ticket", "url": "https://sombaticket.com/"},
+    {"nom": "Texaf Bilembo", "url": "https://www.texaf-bilembo.com/"},
+    {"nom": "PNUD RDC Actualités", "url": "https://www.undp.org/fr/drcongo/actualites"},
+    {"nom": "PNUD RDC Emplois", "url": "https://www.undp.org/fr/drcongo/emplois"},
+    {"nom": "Banque Mondiale RDC Événements", "url": "https://www.banquemondiale.org/fr/country/drc/events"},
+    {"nom": "Banque Mondiale RDC Jeunes", "url": "https://www.banquemondiale.org/fr/news/all?qterm=RDC+jeunes"},
+    {"nom": "FSPEEJ RDC", "url": "https://fspeej-rdc.com/"},
     # Ajoute d'autres sites ici en suivant le même modèle :
     # {"nom": "Autre Organisation", "url": "https://exemple.org/evenements"},
 ]
